@@ -1,0 +1,10 @@
+{
+  "name": "EmeraudeCarte",
+  "version_number": "1.0.0",
+  "website_url": "",
+  "description": "The cartography table only shares the explored map, not the pins, and every portal of the world shows on every player's map.",
+  "dependencies": [
+    "denikson-BepInExPack_Valheim-5.4.2360",
+    "ValheimModding-Jotunn-2.30.2"
+  ]
+}
